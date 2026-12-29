@@ -1,0 +1,28 @@
+name: Báo sai
+description: Báo câu trả lời sai, thiếu căn cứ hoặc dùng văn bản đã hết hiệu lực.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Báo cáo này sẽ hiển thị công khai. Hãy che thông tin cá nhân trong câu hỏi, câu trả lời và ảnh trước khi gửi. Chỉ trích đoạn cần kiểm tra, tránh đăng cả hồ sơ.
+  - type: textarea
+    id: cau-hoi
+    attributes:
+      label: Câu đã hỏi
+      description: Ghi lại câu hỏi đã gửi cho AI sau khi che thông tin cá nhân.
+    validations:
+      required: true
+  - type: textarea
+    id: cho-sai
+    attributes:
+      label: Chỗ sai
+      description: Trích đoạn trả lời cần kiểm tra và giải thích vì sao đoạn đó chưa đúng.
+    validations:
+      required: true
+  - type: textarea
+    id: van-ban
+    attributes:
+      label: Văn bản đúng và đường dẫn
+      description: Ghi số hiệu, điều khoản liên quan và dán đường dẫn đến văn bản để đối chiếu.
+    validations:
+      required: true

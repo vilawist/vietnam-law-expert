@@ -1,0 +1,15 @@
+{
+  "name": "vietnam-law-expert",
+  "owner": {
+    "name": "Vilawist"
+  },
+  "metadata": {
+    "description": "Bộ skill giúp AI tra pháp luật Việt Nam trên Vilawist khi người dùng đặt câu hỏi (đang thử nghiệm)."
+  },
+  "plugins": [
+    {
+      "name": "vietnam-law-expert",
+      "source": "./"
+    }
+  ]
+}

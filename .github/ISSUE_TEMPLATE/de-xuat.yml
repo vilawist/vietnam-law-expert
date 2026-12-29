@@ -1,0 +1,21 @@
+name: Đề xuất cải tiến
+description: Góp ý về cách cài đặt hoặc cách các skill hỗ trợ công việc.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Đề xuất này sẽ hiển thị công khai. Hãy che thông tin cá nhân trước khi gửi.
+  - type: textarea
+    id: tinh-huong
+    attributes:
+      label: Bạn đang làm gì và gặp khó khăn ở đâu?
+      description: Nếu biết tên ứng dụng hoặc skill liên quan, hãy ghi rõ để dễ kiểm tra.
+    validations:
+      required: true
+  - type: textarea
+    id: de-xuat
+    attributes:
+      label: Bạn muốn thay đổi điều gì?
+      description: Mô tả kết quả mong muốn hoặc đưa ra một câu hỏi minh họa.
+    validations:
+      required: true

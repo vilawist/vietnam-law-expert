@@ -1,6 +1,6 @@
 {
   "name": "vietnam-law-expert",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Năm skill giúp AI theo dõi thay đổi, tra luật Việt Nam, giải thích quy định, rà tài liệu và hướng dẫn thủ tục qua Vilawist (đang thử nghiệm).",
   "author": {
     "name": "Vilawist"
